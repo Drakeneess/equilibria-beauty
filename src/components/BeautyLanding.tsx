@@ -241,9 +241,9 @@ export function BeautyLanding() {
             <span className="hero-glow" aria-hidden="true" />
             {christmas && <BeautyHolidaySignature />}
             <div className="eyebrow light"><span className="tiny-rule" />Estética facial &amp; corporal</div>
-            <h1 id="hero-title">Belleza en <em>Equilibrio.</em></h1>
+            <h1 id="hero-title">{christmas ? <>Una Navidad <em>para brillar.</em></> : <>Belleza en <em>Equilibrio.</em></>}</h1>
             <div className="rule" />
-            <p className="hero-p">Tratamientos estéticos enfocados en el cuidado de la piel, la imagen personal y una atención hecha a tu medida.</p>
+            <p className="hero-p">{christmas ? "Celebra las fiestas dedicándote un momento para ti. Descubre nuestros tratamientos faciales y corporales, con el cuidado y la atención personalizada de Equilibria Beauty." : "Tratamientos estéticos enfocados en el cuidado de la piel, la imagen personal y una atención hecha a tu medida."}</p>
             <div className="hero-buttons">
               <button className="btn btn-gold" type="button" onClick={() => openAppointment()}>◷ &nbsp; Solicitar cita</button>
               <a className="btn btn-outline" href="#tratamientos">Ver tratamientos <span className="arrow">↗</span></a>
@@ -261,6 +261,7 @@ export function BeautyLanding() {
 
         <div className="ribbon"><div className="wrap"><span>Estética facial</span><i className="mark" /><span>Estética corporal</span><i className="mark" /><span>Cuidado personalizado</span><i className="mark" /><span>Belleza natural</span></div></div>
 
+        {christmas && <div className="beauty-holiday-editorial"><span className="beauty-holiday-editorial__kicker">Diciembre · Equilibria Beauty</span><p>El lujo de <em>cuidarte.</em></p><span className="beauty-holiday-editorial__caption">Una temporada para celebrar tu belleza.</span></div>}
         <CatalogSection onConsult={openAppointment} />
 
         <section className="brand-section" id="nosotros" aria-labelledby="brand-title">

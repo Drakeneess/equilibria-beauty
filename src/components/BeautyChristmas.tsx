@@ -28,15 +28,16 @@ export function useBeautyChristmas() {
   return active;
 }
 
-const glints = Array.from({length: 18}, (_, i) => ({
-  x: 7 + (i * 37 % 88), y: 6 + (i * 19 % 83), size: 2 + (i % 4),
+const glints = Array.from({length: 38}, (_, i) => ({
+  x: 7 + (i * 37 % 88), y: 6 + (i * 19 % 83), size: 2 + (i % 5),
   delay: -(i * .83), duration: 5 + (i % 5),
 }));
 
 export function BeautyChristmasHero() {
   return <div className="beauty-festive-hero" aria-hidden="true">
+    <div className="beauty-festive-garland" />
     <div className="beauty-festive-ornaments">
-      {[{x:14,size:48,length:74,tone:"champagne"},{x:43,size:31,length:45,tone:"pearl"},{x:77,size:41,length:103,tone:"bronze"}].map((item,i) =>
+      {[{x:9,size:74,length:92,tone:"champagne"},{x:23,size:47,length:164,tone:"wine"},{x:39,size:62,length:63,tone:"pearl"},{x:64,size:52,length:104,tone:"bronze"},{x:82,size:86,length:136,tone:"champagne"},{x:94,size:40,length:65,tone:"wine"}].map((item,i) =>
         <span key={i} className={"beauty-festive-drop beauty-festive-drop--"+item.tone}
           style={{left:item.x+"%","--drop-size":item.size+"px","--drop-length":item.length+"px",animationDelay:-i*1.7+"s"} as React.CSSProperties}>
           <span className="beauty-festive-bauble"/>
@@ -53,7 +54,7 @@ export function BeautyHolidaySignature({footer=false}:{footer?:boolean}) {
       <path d="M50 1 Q52 8 59 10 Q52 12 50 19 Q48 12 41 10 Q48 8 50 1Z" fill="currentColor"/>
       <circle cx="35" cy="10" r="1.2" fill="currentColor"/><circle cx="65" cy="10" r="1.2" fill="currentColor"/>
     </svg>
-    <span>{footer?"Felices fiestas":"Edición de Navidad"}</span>
+    <span>{footer?"Felices fiestas":"Navidad en Equilibria Beauty"}</span>
     {footer&&<p>Que estas fiestas estén llenas de belleza, serenidad y momentos para ti.</p>}
   </div>;
 }
