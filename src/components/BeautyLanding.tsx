@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type FormEvent, type PointerEvent as ReactPointerEvent } from "react";
 import { BrandMark } from "./BrandMark";
+import { useBeautyChristmas, BeautyChristmasHero, BeautyHolidaySignature } from "./BeautyChristmas";
 import { publishedBeautyPackages } from "@/data/catalog";
 import { CatalogSection } from "./CatalogSection";
 import { beautyContact, institutionalSocials } from "@/data/contact";
@@ -31,6 +32,7 @@ const faq = [
 ];
 
 export function BeautyLanding() {
+  const christmas = useBeautyChristmas();
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("inicio");
   const [scrollProgress, setScrollProgress] = useState(0);
@@ -237,6 +239,7 @@ export function BeautyLanding() {
         <section className="hero" id="inicio" aria-labelledby="hero-title" onPointerMove={moveHeroLight} onPointerLeave={resetHeroLight}>
           <div className="hero-copy">
             <span className="hero-glow" aria-hidden="true" />
+            {christmas && <BeautyHolidaySignature />}
             <div className="eyebrow light"><span className="tiny-rule" />Estética facial &amp; corporal</div>
             <h1 id="hero-title">Belleza en <em>Equilibrio.</em></h1>
             <div className="rule" />
@@ -251,6 +254,7 @@ export function BeautyLanding() {
             {/* Imagen propia de la maqueta, sin recursos externos */}
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/images/hero-beauty-hd.webp" alt="Retrato editorial de estética facial y cuidado de la piel" width={1858} height={1690} fetchPriority="high" decoding="async" />
+            {christmas && <BeautyChristmasHero />}
             <div className="hero-photo-credit">Equilibria Beauty<br />Tu belleza, tu esencia</div>
           </div>
         </section>
@@ -437,6 +441,7 @@ export function BeautyLanding() {
             </div>
           </div>
 
+          {christmas && <BeautyHolidaySignature footer />}
           <div className="footer-bottom">
             <span>© 2026 Equilibria Beauty · Parte de Equilibria.</span>
             <span>La disponibilidad se confirma por WhatsApp.</span>
