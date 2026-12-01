@@ -1,0 +1,297 @@
+/* Christmas capsule collection: no permanent brand or catalog changes. */
+body.beauty-christmas {
+  --holiday-gold: #d8b77e;
+  --holiday-pearl: #fff8ed;
+  --holiday-bronze: #a47a4c;
+  --holiday-wine: #63353b;
+  --holiday-olive: #59664d;
+  background: #fffaf2;
+}
+.beauty-christmas .notice--family {
+  background: linear-gradient(100deg,#36241b,#63353b 52%,#36241b);
+  color: #f8e6ce;
+  border-bottom: 1px solid #d8b77e4d;
+}
+.beauty-christmas .header {
+  background: rgba(255,250,242,.97);
+  border-bottom-color: #c8a77375;
+}
+.beauty-christmas .scroll-progress {
+  background: linear-gradient(90deg,#a47a4c,#f2dfb7,#a47a4c);
+}
+.beauty-christmas .nav-links a[aria-current="location"] {color:#805629;}
+.beauty-christmas .btn-gold {
+  color: #382318;
+  background: linear-gradient(112deg,#f3dfb9,#d8b77e 58%,#c29861);
+  box-shadow: 0 9px 25px #24130630,inset 0 1px 0 #fff8edb0;
+}
+.beauty-christmas .hero-copy {
+  background: radial-gradient(ellipse at 80% 6%,#a47a4c38,transparent 45%),
+    radial-gradient(ellipse at 0% 100%,#63353b44,transparent 62%),
+    linear-gradient(125deg,#382318,#54362a 63%,#39251d);
+}
+.beauty-christmas .hero-copy::after {
+  border-color:#d8b77e36;
+  box-shadow:0 0 0 60px #d8b77e0a,0 0 0 140px #d8b77e05;
+}
+.beauty-christmas .hero h1 em {color:#f3dfb9;}
+.beauty-christmas .hero-copy .beauty-holiday-signature {
+  display:flex;align-items:center;gap:10px;margin:0 0 25px;
+  color:#e6ca96;font-size:10px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;
+}
+.beauty-christmas .beauty-holiday-signature svg {width:58px;flex-shrink:0;}
+.beauty-christmas .hero-photo {overflow:hidden;isolation:isolate;}
+.beauty-christmas .hero-photo::after {z-index:1;background:linear-gradient(0deg,#38231873,transparent);}
+.beauty-christmas .hero-photo-credit {z-index:3;}
+.beauty-christmas .beauty-festive-hero {
+  position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden;
+  background:radial-gradient(ellipse at 96% 0%,#f1d5a344,transparent 43%);
+}
+.beauty-christmas .beauty-festive-ornaments {
+  position:absolute;right:0;top:0;width: min(36%, 220px);height:185px;
+  background:url("/seasonal/christmas/gilded-bough.svg") no-repeat right top / 160px auto;
+}
+.beauty-christmas .beauty-festive-drop {
+  position:absolute;top:0;width:0;height:calc(var(--drop-length) + var(--drop-size));transform-origin:0 0;
+  animation:beauty-holiday-sway 8s ease-in-out infinite alternate;
+}
+.beauty-christmas .beauty-festive-drop::before {
+  content:"";position:absolute;top:0;left:0;width:1px;height:var(--drop-length);background:#f2d5a0cc;translate:-50% 0;
+}
+.beauty-christmas .beauty-festive-bauble {
+  position:absolute;left:0;top:var(--drop-length);translate:-50% 0;
+  width:var(--drop-size);height:var(--drop-size);border-radius:50%;
+  background:radial-gradient(circle at 29% 25%,#fff9e7,#d8b77e 32%,#9c764b 78%,#64462f);
+  box-shadow:0 6px 18px #38231845,inset 0 0 0 1px #fff0c94d;
+}
+.beauty-christmas .beauty-festive-drop--pearl .beauty-festive-bauble {
+  background:radial-gradient(circle at 29% 25%,#fffef8,#e9dccc 45%,#a99a87 87%);
+}
+.beauty-christmas .beauty-festive-drop--bronze .beauty-festive-bauble {
+  background:radial-gradient(circle at 30% 23%,#e3b69b,#a47a4c 40%,#63353b 83%);
+}
+.beauty-christmas .beauty-festive-bauble::before {
+  content:"";position:absolute;top:-5px;left:38%;width:24%;height:6px;border-radius:2px;
+  background:linear-gradient(90deg,#9c764b,#f3dfb9,#9c764b);
+}
+.beauty-christmas .beauty-festive-glint {
+  position:absolute;border-radius:50%;background:#fff8ed;box-shadow:0 0 9px #f2d5a0;
+  animation:beauty-holiday-glint 8s ease-in-out infinite;
+}
+@keyframes beauty-holiday-sway {from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+@keyframes beauty-holiday-glint {0%,100%{opacity:.12;transform:translateY(0)}50%{opacity:.62;transform:translateY(-12px)}}
+.beauty-christmas .ribbon {
+  background:linear-gradient(100deg,#e9d9c1,#fff5e5 50%,#e9d9c1);
+  border-block:1px solid #c8a77342;
+}
+.beauty-christmas .ribbon .mark {rotate:45deg;border-radius:0;background:#a47a4c;}
+.beauty-christmas .catalog-section,.beauty-christmas .manifesto,.beauty-christmas .faq,.beauty-christmas .family-section,.beauty-christmas .experience {
+  position:relative;
+  background-image:radial-gradient(ellipse at 95% 0%,#d8b77e20,transparent 45%),linear-gradient(140deg,#fffcf6,#f4e8d7);
+}
+.beauty-christmas .catalog-section {
+  background-image:url("/seasonal/christmas/gilded-bough.svg"),radial-gradient(ellipse at 95% 0%,#d8b77e20,transparent 45%),linear-gradient(140deg,#fffcf6,#f4e8d7);
+  background-repeat:no-repeat; background-position:left top,center,center;background-size:clamp(110px,18vw,300px) auto,auto,auto;
+}
+.beauty-christmas .catalog-card {border-color:#c8a77380;background:linear-gradient(145deg,#fffdf8,#f5e9da);}
+.beauty-christmas .catalog-card:hover {border-color:#a47a4c;box-shadow:0 19px 38px #63353b16,0 0 0 1px #d8b77e44;}
+.beauty-christmas .catalog-tab[aria-pressed="true"] {background:#63353b;color:#fff8ed;}
+.beauty-christmas .brand-story {
+  background:radial-gradient(ellipse at 100% 0%,#d8b77e32,transparent 46%),linear-gradient(135deg,#f5eadb,#e8d4bc);
+}
+.beauty-christmas .brand-story .eyebrow::after,.beauty-christmas .catalog-section .eyebrow::after,.beauty-christmas .faq .eyebrow::after {
+  content:"";display:inline-block;width:9px;height:9px;margin-left:10px;vertical-align:1px;background:#a47a4c;
+  clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);
+}
+.beauty-christmas .manifesto .wrap::before {
+  content:"";display:block;width:180px;height:66px;margin:0 auto 18px;
+  background:url("/seasonal/christmas/gold-engraving.svg") center 45% / 180px auto no-repeat;
+}
+.beauty-christmas .institutional-hero {border-color:#d8b77e7a;}
+.beauty-christmas .institutional-hero__copy {background:linear-gradient(145deg,#4a3024,#302118);}
+.beauty-christmas .institutional-hero__visual {background:radial-gradient(circle at 60% 25%,#d8b77e28,transparent 45%),linear-gradient(150deg,#59664d,#304338 65%,#24362d);}
+.beauty-christmas .contact-text {
+  background:linear-gradient(145deg,#593c2c,#382318 65%,#63353b);
+}
+.beauty-christmas .footer--beauty {
+  background:radial-gradient(ellipse at 90% 0%,#63353b55,transparent 45%),linear-gradient(145deg,#382318,#291a12);
+}
+.beauty-christmas .beauty-holiday-signature--footer {
+  position:relative;text-align:center;color:#e8c896;padding:25px 0 35px;
+  border-top:1px solid #d8b77e40;
+}
+.beauty-christmas .beauty-holiday-signature--footer svg {display:block;width:90px;margin:0 auto 10px;}
+.beauty-christmas .beauty-holiday-signature--footer span {display:block;font:italic 400 clamp(29px,4vw,46px)/1.2 var(--serif);}
+.beauty-christmas .beauty-holiday-signature--footer p {font-size:12px;color:#ebd8c1;line-height:1.8;margin:12px 0 0;}
+@media(max-width:850px) {
+  .beauty-christmas .nav-links {background:#fffaf2;}
+  .beauty-christmas .beauty-festive-ornaments {width:160px;scale:.82;transform-origin:top right;}
+  .beauty-christmas .beauty-festive-glint:nth-of-type(even){display:none;}
+}
+@media(max-width:560px) {
+  .beauty-christmas .hero-copy .beauty-holiday-signature {margin-bottom:14px;font-size:9px;}
+  .beauty-christmas .beauty-festive-ornaments {scale:.64;}
+  .beauty-christmas .catalog-section {background-size:95px auto,auto,auto;}
+}
+@media(prefers-reduced-motion:reduce) {
+  .beauty-christmas .beauty-festive-drop,.beauty-christmas .beauty-festive-glint {animation:none!important;}
+  .beauty-christmas .beauty-festive-glint {opacity:.35;}
+}
+
+/* Grand holiday campaign: festive architecture, not scattered accessories. */
+.beauty-christmas .notice--family {background:linear-gradient(100deg,#48232d,#753942 50%,#48232d);border-color:#d8b77e90;}
+.beauty-christmas .header {background:linear-gradient(100deg,#fffaf2,#f6e9d4 50%,#fffaf2);border-bottom:2px solid #c7a36f;}
+.beauty-christmas .header .brand-link::before {content:"";position:absolute;inset:0 -18px;background:url("/seasonal/christmas/ornamental-corner.svg") no-repeat left top / 64px auto;opacity:.65;pointer-events:none;z-index:-1;}
+.beauty-christmas .hero-copy {background:radial-gradient(ellipse at 15% 10%,#a37d493d,transparent 44%),linear-gradient(125deg,#321f1b,#63353b 65%,#382318);padding-top:96px;}
+.beauty-christmas .hero-copy::before {inset:21px;width:auto;border:1px solid #d8b77e70;background:none;pointer-events:none;}
+.beauty-christmas .hero-copy::after {inset:0;width:auto;height:auto;border:0;border-radius:0;box-shadow:none;background:url("/seasonal/christmas/ornamental-corner.svg") right -30px bottom -70px / clamp(190px,25vw,360px) auto no-repeat;opacity:.50;z-index:0;}
+.beauty-christmas .hero-copy .beauty-holiday-signature {padding:9px 15px;border:1px solid #d8b77e99;background:#4b202d55;border-radius:2px;font-size:10px;letter-spacing:.16em;}
+.beauty-christmas .hero h1 {font-size:clamp(53px,6vw,96px);}
+.beauty-christmas .hero-photo::after {background:linear-gradient(180deg,#3623188c,transparent 34%,transparent 64%,#38231894);inset:0;}
+.beauty-christmas .beauty-festive-hero {background:radial-gradient(ellipse at 90% 0%,#f1d5a34d,transparent 55%);}
+.beauty-christmas .beauty-festive-hero::after {content:"";position:absolute;inset:16px;border:1px solid #f3dfb9a0;pointer-events:none;}
+.beauty-christmas .beauty-festive-garland {position:absolute;top:-23px;left:-3%;width:106%;height:clamp(125px,18vw,255px);background:url("/seasonal/christmas/grand-garland.svg") center top / 100% auto no-repeat;}
+.beauty-christmas .beauty-festive-ornaments {width:100%;height:260px;background:none;top:0;}
+.beauty-christmas .beauty-festive-drop--wine .beauty-festive-bauble {background:radial-gradient(circle at 27% 22%,#d6a1a2,#8b4551 35%,#4b202d 82%);}
+.beauty-christmas .beauty-festive-bauble::after {content:"";position:absolute;inset:0 18%;border:1px solid #fff3d366;border-radius:50%;}
+.beauty-christmas .beauty-festive-glint {box-shadow:0 0 12px 2px #f2d5a06a;}
+.beauty-christmas .ribbon {background:linear-gradient(100deg,#243b2e,#435b43 50%,#243b2e);border-color:#d8b77e99;}
+.beauty-christmas .ribbon span {color:#f5e3bf;}
+.beauty-christmas .ribbon .mark {background:#f2d5a0;}
+.beauty-christmas .beauty-holiday-editorial {position:relative;text-align:center;overflow:hidden;padding:clamp(42px,5vw,74px) 20px;background:radial-gradient(ellipse at 50% 0%,#8e555a,#542831 75%);color:#fff8ed;border-bottom:1px solid #c7a36f;}
+.beauty-christmas .beauty-holiday-editorial::before,.beauty-christmas .beauty-holiday-editorial::after {content:"";position:absolute;inset:0 auto 0 0;width:30%;background:url("/seasonal/christmas/ornamental-corner.svg") no-repeat left top / min(100%,340px) auto;pointer-events:none;opacity:.85;}
+.beauty-christmas .beauty-holiday-editorial::after {left:auto;right:0;transform:scaleX(-1);}
+.beauty-christmas .beauty-holiday-editorial>* {position:relative;z-index:1;}
+.beauty-christmas .beauty-holiday-editorial__kicker,.beauty-christmas .beauty-holiday-editorial__caption {display:block;letter-spacing:.20em;text-transform:uppercase;font-size:10px;color:#f1d7ab;}
+.beauty-christmas .beauty-holiday-editorial p {font:400 clamp(34px,5vw,65px)/1.15 var(--serif);margin:13px 0 17px;}
+.beauty-christmas .beauty-holiday-editorial em {color:#f1d7ab;}
+.beauty-christmas .catalog-section {background-image:url("/seasonal/christmas/luxury-gifts.svg"),url("/seasonal/christmas/ornamental-corner.svg"),linear-gradient(145deg,#fffaf1,#eee0cc);background-position:right 1% top 20px,left top,center;background-size:clamp(115px,25vw,360px) auto,clamp(100px,23vw,310px) auto,auto;}
+.beauty-christmas .catalog-section__heading {position:relative;}
+.beauty-christmas .catalog-section__heading::before {content:"";display:block;height:65px;background:url("/seasonal/christmas/grand-garland.svg") center top / min(100%,480px) auto no-repeat;margin:0 auto 17px;}
+.beauty-christmas .catalog-card {border-color:#b9915c;box-shadow:0 13px 30px #63353b14;}
+.beauty-christmas .catalog-card__image {position:relative;}
+.beauty-christmas .catalog-card__image::after {content:"";position:absolute;inset:0;border-bottom:3px solid #c7a36f;background:linear-gradient(135deg,#e6c89740,transparent 35%);pointer-events:none;}
+.beauty-christmas .catalog-card__bottom {background:linear-gradient(110deg,#f7e9d4,#efe0cc);}
+.beauty-christmas .brand-image {overflow:hidden;}
+.beauty-christmas .brand-image::after,.beauty-christmas .contact-visual::before {content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:url("/seasonal/christmas/ornamental-corner.svg") no-repeat left top / clamp(170px,35%,310px) auto,url("/seasonal/christmas/luxury-gifts.svg") no-repeat right bottom / clamp(130px,27%,240px) auto;}
+.beauty-christmas .brand-story {background:url("/seasonal/christmas/luxury-wreath.svg") no-repeat right -74px top -76px / 240px auto,linear-gradient(145deg,#fff9ed,#ead6ba);}
+.beauty-christmas .manifesto {background:radial-gradient(ellipse at center,#405c46,#203a30);color:#fff8ed;border-block:1px solid #d8b77e;}
+.beauty-christmas .manifesto .wrap::before {width:clamp(155px,19vw,245px);height:auto;aspect-ratio:1;background:url("/seasonal/christmas/luxury-wreath.svg") center / contain no-repeat;margin-bottom:14px;}
+.beauty-christmas .manifesto .eyebrow,.beauty-christmas .manifesto p:last-child,.beauty-christmas .manifesto .quote em {color:#edd1a0;}
+.beauty-christmas .family-section {background:url("/seasonal/christmas/ornamental-corner.svg") no-repeat left top / 280px auto,linear-gradient(145deg,#f9f2e5,#ead7bd);}
+.beauty-christmas .institutional-hero__visual {background:url("/seasonal/christmas/grand-garland.svg") no-repeat center top / 100% auto,radial-gradient(circle at 60% 25%,#b89a654d,transparent 45%),linear-gradient(150deg,#59664d,#244337 65%,#1e352c);}
+.beauty-christmas .faq {background:url("/seasonal/christmas/gold-engraving.svg") no-repeat right top / 220px auto,linear-gradient(145deg,#fff9ee,#eedbc3);}
+.beauty-christmas .contact-text {background:linear-gradient(145deg,#673640,#382318 78%);}
+.beauty-christmas .footer--beauty {border-top:2px solid #d8b77e;background:radial-gradient(ellipse at 50% 0%,#63353b,#291a12 68%);}
+.beauty-christmas .beauty-holiday-signature--footer {padding:clamp(40px,6vw,72px) 18%;background:url("/seasonal/christmas/luxury-tree.svg") no-repeat left center / min(22%,240px) auto,url("/seasonal/christmas/luxury-gifts.svg") no-repeat right center / min(22%,240px) auto;}
+.beauty-christmas .beauty-holiday-signature--footer span {font-size:clamp(32px,5vw,62px);}
+@media(max-width:850px) {
+ .beauty-christmas .hero-copy {padding-top:65px;}
+ .beauty-christmas .hero-copy::before {inset:12px;}
+ .beauty-christmas .beauty-festive-ornaments {width:100%;scale:1;}
+ .beauty-christmas .beauty-festive-drop {scale:.75;transform-origin:0 0;}
+ .beauty-christmas .catalog-section {background-size:18vw auto,18vw auto,auto;}
+ .beauty-christmas .brand-story {background-size:160px auto,auto;}
+}
+@media(max-width:560px) {
+ .beauty-christmas .hero h1 {font-size:clamp(52px,12vw,73px);}
+ .beauty-christmas .beauty-festive-drop {scale:.58;}
+ .beauty-christmas .beauty-festive-drop:nth-child(3),.beauty-christmas .beauty-festive-drop:nth-child(4) {display:none;}
+ .beauty-christmas .beauty-holiday-editorial::before,.beauty-christmas .beauty-holiday-editorial::after {width:25%;opacity:.55;}
+ .beauty-christmas .beauty-holiday-editorial__kicker,.beauty-christmas .beauty-holiday-editorial__caption {letter-spacing:.10em;}
+ .beauty-christmas .catalog-section__heading::before {height:45px;}
+ .beauty-christmas .beauty-holiday-signature--footer {padding:35px 10px 100px;background-position:left bottom,right bottom;background-size:95px auto,95px auto;}
+}
+
+/* Refined editorial composition: one focal point, fully contained artwork. */
+.beauty-christmas .header .brand-link::before {content:none;}
+.beauty-christmas .header {background:linear-gradient(100deg,#fffaf2,#f9efdf 50%,#fffaf2);}
+.beauty-christmas .hero {grid-template-columns:48% 52%;min-height:clamp(620px,45vw,780px);}
+.beauty-christmas .hero-copy {
+  padding:clamp(55px,5vw,88px) clamp(34px,4vw,68px) clamp(50px,5vw,82px) max(38px,calc((100vw - 1280px)/2 + 14px));
+  background:radial-gradient(ellipse at 78% 8%,#92596140,transparent 53%),linear-gradient(130deg,#36231e,#583039 72%,#422b24);
+}
+.beauty-christmas .hero-copy::before {inset:20px;border-color:#d8b77e3d;}
+.beauty-christmas .hero-copy::after {background:none;}
+.beauty-christmas .hero-copy .beauty-holiday-signature {
+  margin:0 0 17px;padding:0;border:0;background:none;gap:8px;letter-spacing:.21em;
+  font-size:10px;color:#efd4a5;
+}
+.beauty-christmas .hero-copy .beauty-holiday-signature svg {width:40px;}
+.beauty-christmas .hero h1 {font-size:clamp(52px,5.65vw,94px);line-height:1.03;max-width:none;margin:0;letter-spacing:-.048em;}
+.beauty-christmas .hero h1 em {display:block;color:#f3dfb9;}
+.beauty-christmas .hero .rule {margin:24px 0 0;width:48px;}
+.beauty-christmas .hero .hero-p {margin:18px 0 24px;max-width:470px;line-height:1.75;font-size:14px;}
+.beauty-christmas .hero-details {margin-top:29px;letter-spacing:.14em;line-height:1.7;gap:8px;}
+.beauty-christmas .hero-photo {min-height:inherit;}
+.beauty-christmas .hero-photo::after {background:linear-gradient(180deg,#36231859,transparent 30%,transparent 76%,#3823186b);}
+.beauty-christmas .beauty-festive-hero {background:radial-gradient(ellipse at 95% 0%,#f1d5a32b,transparent 40%);}
+.beauty-christmas .beauty-festive-hero::after {inset:20px;border-color:#f3dfb95c;}
+.beauty-christmas .beauty-festive-garland {
+  top:12px;left:4%;width:92%;height:auto;aspect-ratio:1200/190;
+  background:url("/seasonal/christmas/hero-garland.svg") center top / contain no-repeat;
+}
+.beauty-christmas .beauty-festive-ornaments {top:18px;height:200px;}
+.beauty-christmas .beauty-festive-glint {box-shadow:0 0 8px #f2d5a06a;}
+.beauty-christmas .beauty-holiday-editorial {padding:clamp(36px,4vw,58px) 20px;}
+.beauty-christmas .beauty-holiday-editorial::before,.beauty-christmas .beauty-holiday-editorial::after {
+  width:24%;background-image:url("/seasonal/christmas/catalog-sprig.svg");background-size:min(100%,225px) auto;opacity:.78;
+  background-position:24px center;
+}
+.beauty-christmas .beauty-holiday-editorial p {font-size:clamp(32px,4.3vw,56px);}
+.beauty-christmas .catalog-section {
+  padding-top:clamp(65px,6vw,98px);
+  background-image:url("/seasonal/christmas/luxury-gifts.svg"),url("/seasonal/christmas/catalog-sprig.svg"),linear-gradient(145deg,#fffaf1,#eee0cc);
+  background-position:right clamp(24px,3.5vw,65px) top 34px,left clamp(24px,3.5vw,65px) top 34px,center;
+  background-size:clamp(130px,17vw,260px) auto,clamp(130px,17vw,260px) auto,auto;
+}
+.beauty-christmas .catalog-section__heading::before {
+  width:min(100%,440px);height:auto;aspect-ratio:1200/225;
+  background:url("/seasonal/christmas/catalog-garland.svg") center / contain no-repeat;margin:0 auto 17px;
+}
+.beauty-christmas .brand-image::after,.beauty-christmas .contact-visual::before {
+  background:url("/seasonal/christmas/catalog-sprig.svg") no-repeat left 18px top 18px / clamp(100px,23%,200px) auto;
+}
+.beauty-christmas .brand-story {
+  background:url("/seasonal/christmas/luxury-wreath.svg") no-repeat right 26px top 22px / clamp(78px,8vw,122px) auto,linear-gradient(145deg,#fff9ed,#ead6ba);
+}
+.beauty-christmas .manifesto .wrap::before {width:clamp(128px,13vw,175px);}
+.beauty-christmas .family-section {background:linear-gradient(145deg,#f9f2e5,#ead7bd);}
+.beauty-christmas .institutional-hero__visual {
+  background:url("/seasonal/christmas/hero-garland.svg") no-repeat center top 12px / 88% auto,radial-gradient(circle at 60% 25%,#b89a654d,transparent 45%),linear-gradient(150deg,#59664d,#244337 65%,#1e352c);
+}
+.beauty-christmas .institutional-hero__visual-top {margin-top:clamp(35px,5vw,75px);}
+.beauty-christmas .faq {background:url("/seasonal/christmas/gold-engraving.svg") no-repeat right 22px top 18px / 135px auto,linear-gradient(145deg,#fff9ee,#eedbc3);}
+.beauty-christmas .beauty-holiday-signature--footer {background-size:min(15%,150px) auto,min(15%,150px) auto;padding:40px 17%;}
+.beauty-christmas .beauty-holiday-signature--footer span {font-size:clamp(32px,4.2vw,53px);}
+@media(max-width:1100px) {
+ .beauty-christmas .catalog-section {background-size:clamp(82px,12vw,155px) auto,clamp(82px,12vw,155px) auto,auto;}
+}
+@media(max-width:850px) {
+ .beauty-christmas .hero {grid-template-columns:1fr;min-height:0;}
+ .beauty-christmas .hero-copy {padding:65px 38px;min-height:490px;}
+ .beauty-christmas .hero-copy::before,.beauty-christmas .beauty-festive-hero::after {inset:12px;}
+ .beauty-christmas .hero h1 {font-size:clamp(54px,9vw,82px);}
+ .beauty-christmas .hero-photo {min-height:440px;}
+ .beauty-christmas .catalog-section {background-position:right 10px top 12px,left 10px top 12px,center;}
+ .beauty-christmas .catalog-section__heading::before {width:min(70%,360px);}
+ .beauty-christmas .brand-story {background-size:90px auto,auto;background-position:right 14px top 12px,center;}
+ .beauty-christmas .institutional-hero__visual-top {margin-top:35px;}
+}
+@media(max-width:560px) {
+ .beauty-christmas .hero-copy {padding:54px 28px 52px;min-height:0;}
+ .beauty-christmas .hero h1 {font-size:clamp(48px,12vw,70px);}
+ .beauty-christmas .hero .hero-p {font-size:13px;}
+ .beauty-christmas .hero-details {margin-top:22px;}
+ .beauty-christmas .hero-photo {min-height:360px;}
+ .beauty-christmas .beauty-festive-drop:nth-child(2),.beauty-christmas .beauty-festive-drop:nth-child(3) {display:none;}
+ .beauty-christmas .beauty-festive-drop:nth-child(4) {display:block;}
+ .beauty-christmas .beauty-festive-garland {top:7px;}
+ .beauty-christmas .beauty-festive-ornaments {top:5px;}
+ .beauty-christmas .beauty-holiday-editorial::before,.beauty-christmas .beauty-holiday-editorial::after {opacity:.35;background-position:left top;}
+ .beauty-christmas .catalog-section {padding-top:55px;background-size:70px auto,70px auto,auto;}
+ .beauty-christmas .catalog-section__heading::before {width:min(70%,280px);}
+ .beauty-christmas .brand-story {background-size:72px auto,auto;}
+ .beauty-christmas .faq {background-size:85px auto,auto;}
+ .beauty-christmas .beauty-holiday-signature--footer {padding:30px 10px 95px;background-position:left bottom,right bottom;background-size:75px auto,75px auto;}
+}

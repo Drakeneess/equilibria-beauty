@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type FormEvent, type PointerEvent as ReactPointerEvent } from "react";
 import { BrandMark } from "./BrandMark";
+import { useBeautyChristmas, BeautyChristmasHero, BeautyHolidaySignature } from "./BeautyChristmas";
 import { publishedBeautyPackages } from "@/data/catalog";
 import { CatalogSection } from "./CatalogSection";
 import { beautyContact, institutionalSocials } from "@/data/contact";
@@ -31,6 +32,7 @@ const faq = [
 ];
 
 export function BeautyLanding() {
+  const christmas = useBeautyChristmas();
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("inicio");
   const [scrollProgress, setScrollProgress] = useState(0);
@@ -237,10 +239,10 @@ export function BeautyLanding() {
         <section className="hero" id="inicio" aria-labelledby="hero-title" onPointerMove={moveHeroLight} onPointerLeave={resetHeroLight}>
           <div className="hero-copy">
             <span className="hero-glow" aria-hidden="true" />
-            <div className="eyebrow light"><span className="tiny-rule" />Estética facial &amp; corporal</div>
-            <h1 id="hero-title">Belleza en <em>Equilibrio.</em></h1>
+            {christmas ? <BeautyHolidaySignature /> : <div className="eyebrow light"><span className="tiny-rule" />Estética facial &amp; corporal</div>}
+            <h1 id="hero-title">{christmas ? <>Una Navidad <em>para brillar.</em></> : <>Belleza en <em>Equilibrio.</em></>}</h1>
             <div className="rule" />
-            <p className="hero-p">Tratamientos estéticos enfocados en el cuidado de la piel, la imagen personal y una atención hecha a tu medida.</p>
+            <p className="hero-p">{christmas ? "Celebra estas fiestas dedicándote un momento para ti. Descubre nuestros tratamientos faciales y corporales con atención personalizada." : "Tratamientos estéticos enfocados en el cuidado de la piel, la imagen personal y una atención hecha a tu medida."}</p>
             <div className="hero-buttons">
               <button className="btn btn-gold" type="button" onClick={() => openAppointment()}>◷ &nbsp; Solicitar cita</button>
               <a className="btn btn-outline" href="#tratamientos">Ver tratamientos <span className="arrow">↗</span></a>
@@ -251,12 +253,14 @@ export function BeautyLanding() {
             {/* Imagen propia de la maqueta, sin recursos externos */}
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/images/hero-beauty-hd.webp" alt="Retrato editorial de estética facial y cuidado de la piel" width={1858} height={1690} fetchPriority="high" decoding="async" />
+            {christmas && <BeautyChristmasHero />}
             <div className="hero-photo-credit">Equilibria Beauty<br />Tu belleza, tu esencia</div>
           </div>
         </section>
 
         <div className="ribbon"><div className="wrap"><span>Estética facial</span><i className="mark" /><span>Estética corporal</span><i className="mark" /><span>Cuidado personalizado</span><i className="mark" /><span>Belleza natural</span></div></div>
 
+        {christmas && <div className="beauty-holiday-editorial"><span className="beauty-holiday-editorial__kicker">Diciembre · Equilibria Beauty</span><p>El lujo de <em>cuidarte.</em></p><span className="beauty-holiday-editorial__caption">Una temporada para celebrar tu belleza.</span></div>}
         <CatalogSection onConsult={openAppointment} />
 
         <section className="brand-section" id="nosotros" aria-labelledby="brand-title">
@@ -437,6 +441,7 @@ export function BeautyLanding() {
             </div>
           </div>
 
+          {christmas && <BeautyHolidaySignature footer />}
           <div className="footer-bottom">
             <span>© 2026 Equilibria Beauty · Parte de Equilibria.</span>
             <span>La disponibilidad se confirma por WhatsApp.</span>
