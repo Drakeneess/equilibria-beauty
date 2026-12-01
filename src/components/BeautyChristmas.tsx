@@ -28,16 +28,15 @@ export function useBeautyChristmas() {
   return active;
 }
 
-const glints = Array.from({length: 22}, (_, i) => ({
+const glints = Array.from({length: 14}, (_, i) => ({
   x: i % 2 === 0 ? 4 + (i * 11 % 19) : 79 + (i * 13 % 17), y: 10 + (i * 19 % 77), size: 2 + (i % 4),
   delay: -(i * .83), duration: 5 + (i % 5),
 }));
 
 export function BeautyChristmasHero() {
   return <div className="beauty-festive-hero" aria-hidden="true">
-    <div className="beauty-festive-garland" />
     <div className="beauty-festive-ornaments">
-      {[{x:10,size:55,length:92,tone:"champagne"},{x:22,size:34,length:62,tone:"wine"},{x:81,size:37,length:64,tone:"pearl"},{x:92,size:49,length:113,tone:"bronze"}].map((item,i) =>
+      {[{x:9,size:42,length:67,tone:"champagne"},{x:19,size:27,length:42,tone:"pearl"},{x:86,size:29,length:48,tone:"pearl"},{x:94,size:38,length:76,tone:"champagne"}].map((item,i) =>
         <span key={i} className={"beauty-festive-drop beauty-festive-drop--"+item.tone}
           style={{left:item.x+"%","--drop-size":item.size+"px","--drop-length":item.length+"px",animationDelay:-i*1.7+"s"} as React.CSSProperties}>
           <span className="beauty-festive-bauble"/>
