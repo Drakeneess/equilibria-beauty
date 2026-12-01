@@ -4,7 +4,7 @@ body.beauty-christmas {
   --holiday-pearl: #fff8ed;
   --holiday-bronze: #a47a4c;
   --holiday-wine: #63353b;
-  --holiday-olive: #59664d;
+  --holiday-antique-gold: #ac916f;
   background: #fffaf2;
 }
 .beauty-christmas .notice--family {
@@ -109,7 +109,7 @@ body.beauty-christmas {
 }
 .beauty-christmas .institutional-hero {border-color:#d8b77e7a;}
 .beauty-christmas .institutional-hero__copy {background:linear-gradient(145deg,#4a3024,#302118);}
-.beauty-christmas .institutional-hero__visual {background:radial-gradient(circle at 60% 25%,#d8b77e28,transparent 45%),linear-gradient(150deg,#59664d,#304338 65%,#24362d);}
+.beauty-christmas .institutional-hero__visual {background:radial-gradient(circle at 60% 25%,#d8b77e28,transparent 45%),linear-gradient(150deg,#ac916f,#a1825e 65%,#896849);}
 .beauty-christmas .contact-text {
   background:linear-gradient(145deg,#593c2c,#382318 65%,#63353b);
 }
@@ -155,7 +155,7 @@ body.beauty-christmas {
 .beauty-christmas .beauty-festive-drop--wine .beauty-festive-bauble {background:radial-gradient(circle at 27% 22%,#d6a1a2,#8b4551 35%,#4b202d 82%);}
 .beauty-christmas .beauty-festive-bauble::after {content:"";position:absolute;inset:0 18%;border:1px solid #fff3d366;border-radius:50%;}
 .beauty-christmas .beauty-festive-glint {box-shadow:0 0 12px 2px #f2d5a06a;}
-.beauty-christmas .ribbon {background:linear-gradient(100deg,#243b2e,#435b43 50%,#243b2e);border-color:#d8b77e99;}
+.beauty-christmas .ribbon {background:linear-gradient(100deg,#9f7d56,#c4a275 50%,#9f7d56);border-color:#d8b77e99;}
 .beauty-christmas .ribbon span {color:#f5e3bf;}
 .beauty-christmas .ribbon .mark {background:#f2d5a0;}
 .beauty-christmas .beauty-holiday-editorial {position:relative;text-align:center;overflow:hidden;padding:clamp(42px,5vw,74px) 20px;background:radial-gradient(ellipse at 50% 0%,#8e555a,#542831 75%);color:#fff8ed;border-bottom:1px solid #c7a36f;}
@@ -175,11 +175,11 @@ body.beauty-christmas {
 .beauty-christmas .brand-image {overflow:hidden;}
 .beauty-christmas .brand-image::after,.beauty-christmas .contact-visual::before {content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:url("/seasonal/christmas/ornamental-corner.svg") no-repeat left top / clamp(170px,35%,310px) auto,url("/seasonal/christmas/luxury-gifts.svg") no-repeat right bottom / clamp(130px,27%,240px) auto;}
 .beauty-christmas .brand-story {background:url("/seasonal/christmas/luxury-wreath.svg") no-repeat right -74px top -76px / 240px auto,linear-gradient(145deg,#fff9ed,#ead6ba);}
-.beauty-christmas .manifesto {background:radial-gradient(ellipse at center,#405c46,#203a30);color:#fff8ed;border-block:1px solid #d8b77e;}
+.beauty-christmas .manifesto {background:radial-gradient(ellipse at center,#d7bd96,#b6966e);color:#fff8ed;border-block:1px solid #d8b77e;}
 .beauty-christmas .manifesto .wrap::before {width:clamp(155px,19vw,245px);height:auto;aspect-ratio:1;background:url("/seasonal/christmas/luxury-wreath.svg") center / contain no-repeat;margin-bottom:14px;}
 .beauty-christmas .manifesto .eyebrow,.beauty-christmas .manifesto p:last-child,.beauty-christmas .manifesto .quote em {color:#edd1a0;}
 .beauty-christmas .family-section {background:url("/seasonal/christmas/ornamental-corner.svg") no-repeat left top / 280px auto,linear-gradient(145deg,#f9f2e5,#ead7bd);}
-.beauty-christmas .institutional-hero__visual {background:url("/seasonal/christmas/grand-garland.svg") no-repeat center top / 100% auto,radial-gradient(circle at 60% 25%,#b89a654d,transparent 45%),linear-gradient(150deg,#59664d,#244337 65%,#1e352c);}
+.beauty-christmas .institutional-hero__visual {background:url("/seasonal/christmas/grand-garland.svg") no-repeat center top / 100% auto,radial-gradient(circle at 60% 25%,#b89a654d,transparent 45%),linear-gradient(150deg,#ac916f,#a78660 65%,#896849);}
 .beauty-christmas .faq {background:url("/seasonal/christmas/gold-engraving.svg") no-repeat right top / 220px auto,linear-gradient(145deg,#fff9ee,#eedbc3);}
 .beauty-christmas .contact-text {background:linear-gradient(145deg,#673640,#382318 78%);}
 .beauty-christmas .footer--beauty {border-top:2px solid #d8b77e;background:radial-gradient(ellipse at 50% 0%,#63353b,#291a12 68%);}
@@ -258,7 +258,7 @@ body.beauty-christmas {
 .beauty-christmas .manifesto .wrap::before {width:clamp(128px,13vw,175px);}
 .beauty-christmas .family-section {background:linear-gradient(145deg,#f9f2e5,#ead7bd);}
 .beauty-christmas .institutional-hero__visual {
-  background:url("/seasonal/christmas/hero-garland.svg") no-repeat center top 12px / 88% auto,radial-gradient(circle at 60% 25%,#b89a654d,transparent 45%),linear-gradient(150deg,#59664d,#244337 65%,#1e352c);
+  background:url("/seasonal/christmas/hero-garland.svg") no-repeat center top 12px / 88% auto,radial-gradient(circle at 60% 25%,#b89a654d,transparent 45%),linear-gradient(150deg,#ac916f,#a78660 65%,#896849);
 }
 .beauty-christmas .institutional-hero__visual-top {margin-top:clamp(35px,5vw,75px);}
 .beauty-christmas .faq {background:url("/seasonal/christmas/gold-engraving.svg") no-repeat right 22px top 18px / 135px auto,linear-gradient(145deg,#fff9ee,#eedbc3);}
@@ -296,14 +296,14 @@ body.beauty-christmas {
  .beauty-christmas .beauty-holiday-signature--footer {padding:30px 10px 95px;background-position:left bottom,right bottom;background-size:75px auto,75px auto;}
 }
 
-/* Production polish: luminous champagne, ivory and fir, rather than dark wine panels.
+/* Production polish: luminous champagne, ivory and antique gold, rather than dark wine panels.
    Burgundy remains only in the small decorative artwork, not the page surfaces. */
 body.beauty-christmas {
   --holiday-wine: #795344;
-  --holiday-olive: #52694d;
+  --holiday-antique-gold: #79552e;
 }
 .beauty-christmas .notice--family {
-  background:linear-gradient(100deg,#3c5540,#52694d 50%,#3c5540);
+  background:linear-gradient(100deg,#76543b,#79552e 50%,#76543b);
   color:#fff8ed;
 }
 .beauty-christmas .notice--family a {color:#f6dfb5;}
@@ -315,7 +315,7 @@ body.beauty-christmas {
 .beauty-christmas .hero-copy::before {border-color:#a47a4c66;}
 .beauty-christmas .hero-copy .beauty-holiday-signature {color:#79552e;}
 .beauty-christmas .hero h1 {color:#382318;}
-.beauty-christmas .hero h1 em {color:#52694d;}
+.beauty-christmas .hero h1 em {color:#79552e;}
 .beauty-christmas .hero .hero-p {color:#594638;}
 .beauty-christmas .hero .rule {background:#a47a4c;}
 .beauty-christmas .hero-details {color:#695441;}
@@ -328,28 +328,28 @@ body.beauty-christmas {
 .beauty-christmas .beauty-festive-ornaments {top:7px;height:130px;}
 .beauty-christmas .beauty-festive-glint {box-shadow:0 0 6px #f2d5a059;}
 .beauty-christmas .ribbon {
-  background:linear-gradient(90deg,#e3e7d7,#eff1e7,#e3e7d7);
+  background:linear-gradient(90deg,#f0e0c8,#fff8ed,#f0e0c8);
   border-color:#b79a6d70;
 }
-.beauty-christmas .ribbon span {color:#40533a;}
+.beauty-christmas .ribbon span {color:#65492f;}
 .beauty-christmas .ribbon .mark {background:#9b7746;}
 .beauty-christmas .beauty-holiday-editorial {
   background:radial-gradient(ellipse at center,#fffcf6,#f1e2c9);
   color:#382318;
   border-color:#c7a36f80;
 }
-.beauty-christmas .beauty-holiday-editorial em {color:#52694d;}
+.beauty-christmas .beauty-holiday-editorial em {color:#79552e;}
 .beauty-christmas .beauty-holiday-editorial__kicker,
 .beauty-christmas .beauty-holiday-editorial__caption {color:#79552e;}
 .beauty-christmas .beauty-holiday-editorial::before,
 .beauty-christmas .beauty-holiday-editorial::after {opacity:.63;}
-.beauty-christmas .catalog-tab[aria-pressed="true"] {background:#52694d;color:#fff8ed;}
+.beauty-christmas .catalog-tab[aria-pressed="true"] {background:#79552e;color:#fff8ed;}
 .beauty-christmas .manifesto {
-  background:radial-gradient(ellipse at center,#f4f3e9,#dce4d2);
-  color:#33462e;
+  background:radial-gradient(ellipse at center,#fffaf2,#efe0c9);
+  color:#493326;
 }
 .beauty-christmas .manifesto .eyebrow,
-.beauty-christmas .manifesto p:last-child {color:#52613e;}
+.beauty-christmas .manifesto p:last-child {color:#79552e;}
 .beauty-christmas .manifesto .quote em {color:#79552e;}
 .beauty-christmas .institutional-hero {background:#fff8ed;box-shadow:0 18px 45px #59463818;}
 .beauty-christmas .institutional-hero__copy {
@@ -359,28 +359,28 @@ body.beauty-christmas {
 .beauty-christmas .institutional-hero__kicker {color:#79552e;}
 .beauty-christmas .institutional-hero__kicker-rule {background:#a47a4c;}
 .beauty-christmas .institutional-hero__copy h2 {color:#382318;}
-.beauty-christmas .institutional-hero__copy h2 em {color:#52694d;}
+.beauty-christmas .institutional-hero__copy h2 em {color:#79552e;}
 .beauty-christmas .institutional-hero__lead {color:#4b392c;}
 .beauty-christmas .institutional-hero__description {color:#594638;}
 .beauty-christmas .institutional-hero__domain {color:#715b45;}
 .beauty-christmas .institutional-hero__visual {
-  background:radial-gradient(circle at 65% 22%,#82967440,transparent 55%),linear-gradient(150deg,#52694d,#3c5743 65%,#344c39);
+  background:radial-gradient(circle at 65% 22%,#e8ca9840,transparent 55%),linear-gradient(150deg,#79552e,#c6a77a 65%,#b58f5e);
 }
 .beauty-christmas .institutional-hero__visual-top {margin-top:0;}
 .beauty-christmas .institutional-hero__visual-center .institutional-hero__tagline {color:#fff8ed;}
 .beauty-christmas .contact-banner {background:#f3e5d1;color:#382318;}
 .beauty-christmas .contact-text {background:linear-gradient(145deg,#fff8ed,#eddbbf);color:#382318;}
 .beauty-christmas .contact-text .section-title {color:#382318;}
-.beauty-christmas .contact-text .section-title em {color:#52694d;}
+.beauty-christmas .contact-text .section-title em {color:#79552e;}
 .beauty-christmas .contact-text .eyebrow {color:#79552e;}
 .beauty-christmas .contact-text p,.beauty-christmas .contact-fact {color:#594638;}
 .beauty-christmas .contact-facts {border-top-color:#bba27b80;}
 .beauty-christmas .contact-fact__label {color:#79552e;}
-.beauty-christmas .contact-fact a,.beauty-christmas .contact-direct {color:#405738;text-decoration-color:#52694d80;}
+.beauty-christmas .contact-fact a,.beauty-christmas .contact-direct {color:#79552e;text-decoration-color:#79552e80;}
 .beauty-christmas .contact-fact a:hover,.beauty-christmas .contact-direct:hover,
-.beauty-christmas .contact-fact a:focus-visible,.beauty-christmas .contact-direct:focus-visible {color:#33462e;text-decoration-color:currentColor;}
+.beauty-christmas .contact-fact a:focus-visible,.beauty-christmas .contact-direct:focus-visible {color:#493326;text-decoration-color:currentColor;}
 .beauty-christmas .footer--beauty {
-  background:radial-gradient(ellipse at 50% 0%,#52694d,#354c3b 78%);
+  background:radial-gradient(ellipse at 50% 0%,#79552e,#70503a 78%);
   color:#fff8ed;
 }
 .beauty-christmas .footer--beauty :is(.footer-intro--beauty p,.footer-address>span,.footer-hours__details p,.footer-bottom) {color:#f0e4d0;}
@@ -388,3 +388,39 @@ body.beauty-christmas {
 @media(max-width:560px) {
   .beauty-christmas .beauty-holiday-editorial::before,.beauty-christmas .beauty-holiday-editorial::after {opacity:.32;}
 }
+
+/* Beauty holiday identity: warm metallics only, including the cross-brand card.
+   The institutional site's own palette is unaffected. */
+body.beauty-christmas {
+  --holiday-antique-gold: #a47a4c;
+}
+.beauty-christmas .hero h1 em,
+.beauty-christmas .beauty-holiday-editorial em,
+.beauty-christmas .institutional-hero__copy h2 em,
+.beauty-christmas .contact-text .section-title em {color:#8b6035;}
+.beauty-christmas .notice--family {
+  background:linear-gradient(100deg,#76543b,#89633e 50%,#76543b);
+}
+.beauty-christmas .catalog-tab[aria-pressed="true"] {background:#79552e;color:#fff8ed;}
+.beauty-christmas .institutional-hero__visual {
+  color:#493326;
+  background:radial-gradient(circle at 64% 25%,#fff5dbb0,transparent 53%),linear-gradient(150deg,#f1dfbc,#dfbe87 68%,#cda977);
+}
+.beauty-christmas .institutional-hero__visual::before,
+.beauty-christmas .institutional-hero__visual::after {border-color:#96704438;}
+.beauty-christmas .institutional-hero__ambient {background:radial-gradient(circle at 72% 62%,#fff8ed35,transparent 50%);}
+.beauty-christmas .institutional-hero__visual-top,
+.beauty-christmas .institutional-hero__visual-bottom {color:#5f432b;}
+.beauty-christmas .institutional-hero__visual-center strong {color:#493326;}
+.beauty-christmas .institutional-hero__visual-center .institutional-hero__tagline {color:#65492f;}
+.beauty-christmas .institutional-hero__orbit,
+.beauty-christmas .institutional-hero__orbit span {border-color:#79552e;}
+.beauty-christmas .institutional-hero__visual-bottom {border-top-color:#96704455;}
+.beauty-christmas .institutional-hero__visual-action {color:#493326;border-bottom-color:#79552e99;}
+.beauty-christmas .institutional-hero__visual:hover,
+.beauty-christmas .institutional-hero__visual:focus-visible {filter:brightness(1.035);}
+.beauty-christmas .footer--beauty {
+  background:radial-gradient(ellipse at 50% 0%,#806047,#60442f 82%);
+  color:#fff8ed;
+}
+.beauty-christmas .footer--beauty :is(.footer-heading,.footer-specialty,.footer-socials__title,.footer-contact-strip__copy > span) {color:#f9e2b9;}
