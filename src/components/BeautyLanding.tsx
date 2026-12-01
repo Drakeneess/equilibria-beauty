@@ -260,7 +260,15 @@ export function BeautyLanding() {
 
         <div className="ribbon"><div className="wrap"><span>Estética facial</span><i className="mark" /><span>Estética corporal</span><i className="mark" /><span>Cuidado personalizado</span><i className="mark" /><span>Belleza natural</span></div></div>
 
-        {christmas && <div className="beauty-holiday-editorial"><span className="beauty-holiday-editorial__kicker">Diciembre · Equilibria Beauty</span><p>El lujo de <em>cuidarte.</em></p><span className="beauty-holiday-editorial__caption">Una temporada para celebrar tu belleza.</span></div>}
+        {christmas && (
+          <div className="beauty-holiday-editorial">
+            <div className="beauty-holiday-editorial__copy">
+              <span className="beauty-holiday-editorial__kicker">Diciembre · Equilibria Beauty</span>
+              <p>El lujo de <em>cuidarte.</em></p>
+              <span className="beauty-holiday-editorial__caption">Una temporada para celebrar tu belleza.</span>
+            </div>
+          </div>
+        )}
         <CatalogSection onConsult={openAppointment} />
 
         <section className="brand-section" id="nosotros" aria-labelledby="brand-title">
