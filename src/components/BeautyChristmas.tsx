@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useBeautyHolidayMotion } from "./BeautyHolidayMotion";
 
 const START = Date.parse("2026-12-01T00:00:00-04:00");
 const END = Date.parse("2026-12-27T00:00:00-04:00");
@@ -25,6 +26,7 @@ export function useBeautyChristmas() {
       document.body.classList.remove("beauty-christmas");
     };
   }, []);
+  useBeautyHolidayMotion(active);
   return active;
 }
 

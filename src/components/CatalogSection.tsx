@@ -75,7 +75,7 @@ export function CatalogSection({onConsult}:{onConsult:(packageName:string)=>void
         {shown.length > 0 ? (
           <div className="catalog-grid">
             {shown.map((item,index)=>(
-              <article key={item.id} className="catalog-card" aria-labelledby={"catalog-title-"+item.id}>
+              <article key={item.id} className="catalog-card" data-holiday-ornament={publishedBeautyPackages.indexOf(item) % 6} aria-labelledby={"catalog-title-"+item.id}>
                 <div className="catalog-card__image">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
