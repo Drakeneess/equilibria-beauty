@@ -273,7 +273,7 @@ export function BeautyLanding() {
           </div>
         )}
         {newYear && <BeautyNewYearEditorial />}
-        <CatalogSection onConsult={openAppointment} />
+        <CatalogSection onConsult={openAppointment} newYear={newYear} />
 
         <section className="brand-section" id="nosotros" aria-labelledby="brand-title">
           <div className="brand-layout">

@@ -1,5 +1,6 @@
 "use client";
 
+import { BeautyNewYearArt } from "./BeautyNewYear";
 import { useMemo, useState } from "react";
 import { publishedBeautyPackages, type CatalogPackage, type CatalogCategory } from "@/data/catalog";
 import { getCatalogImage } from "@/data/catalog/media";
@@ -18,7 +19,7 @@ function sessionText(item:CatalogPackage) {
   return item.sessions.mode === "per_procedure" ? "Sesiones por técnica" : "Sesiones: consultar";
 }
 
-export function CatalogSection({onConsult}:{onConsult:(packageName:string)=>void}) {
+export function CatalogSection({onConsult,newYear=false}:{onConsult:(packageName:string)=>void;newYear?:boolean}) {
   const [category,setCategory] = useState<Category>("all");
   const [search,setSearch] = useState("");
   const [limit,setLimit] = useState(PAGE_SIZE);
@@ -51,6 +52,7 @@ export function CatalogSection({onConsult}:{onConsult:(packageName:string)=>void
           </div>
         </div>
 
+        {newYear && <div className="bny-catalog-band" aria-hidden="true"><span>✦</span><span>Golden Midnight · 2027</span><span>✦</span></div>}
         <div className="catalog-controls">
           <div className="catalog-categories" role="group" aria-label="Filtrar paquetes por categoría">
             {categoryOptions.map(option => (
@@ -77,6 +79,7 @@ export function CatalogSection({onConsult}:{onConsult:(packageName:string)=>void
             {shown.map((item,index)=>(
               <article key={item.id} className="catalog-card" data-holiday-ornament={publishedBeautyPackages.indexOf(item) % 6} aria-labelledby={"catalog-title-"+item.id}>
                 <div className="catalog-card__image">
+                  {newYear && <BeautyNewYearArt />}
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={getCatalogImage(item).src}
