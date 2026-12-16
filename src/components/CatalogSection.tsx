@@ -43,8 +43,8 @@ export function CatalogSection({onConsult,newYear=false}:{onConsult:(packageName
       <div className="wrap">
         <div className="section-head catalog-section__heading" data-reveal>
           <div className="eyebrow">Catálogo Equilibria Beauty</div>
-          <h2 className="section-title" id="services-title">El arte de <em>cuidarte.</em></h2>
-          <p className="section-desc">Descubre nuestros paquetes faciales y corporales, conoce qué incluye cada uno y consulta cómo comenzar.</p>
+          <h2 className="section-title" id="services-title">Tratamientos <em>faciales y corporales.</em></h2>
+          <p className="section-desc">Explora el catálogo de estética facial y corporal de Equilibria Beauty en La Paz. Compara los procedimientos incluidos en cada paquete y consulta con nuestro equipo las sesiones y opciones de cuidado personal.</p>
           <div className="catalog-overview">
             <span><strong>{numberIn("facial")}</strong> faciales</span><span className="catalog-overview__divider" aria-hidden="true" />
             <span><strong>{numberIn("corporal")}</strong> corporales</span><span className="catalog-overview__divider" aria-hidden="true" />
