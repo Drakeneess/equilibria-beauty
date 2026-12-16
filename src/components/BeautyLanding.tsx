@@ -214,6 +214,7 @@ export function BeautyLanding() {
 
   return (
     <>
+      <a className="seo-skip-link" href="#main-content">Saltar al contenido principal</a>
       <div className="notice notice--family"><span>Estética facial y corporal · Equilibria Beauty</span><a href="https://www.equilibria.cloud/" target="_blank" rel="noopener noreferrer" aria-label="Conocer la web institucional de Equilibria (se abre en otra pestaña)">Conoce Equilibria <span aria-hidden="true">↗</span></a></div>
       <header className={`header${isScrolled ? " header--scrolled" : ""}`}>
         <div className="scroll-progress" aria-hidden="true" style={{ transform: `scaleX(${scrollProgress})` }} />
@@ -237,7 +238,7 @@ export function BeautyLanding() {
         </div>
       </header>
 
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <section className="hero" id="inicio" aria-labelledby="hero-title" onPointerMove={moveHeroLight} onPointerLeave={resetHeroLight}>
           <div className="hero-copy">
             <span className="hero-glow" aria-hidden="true" />
