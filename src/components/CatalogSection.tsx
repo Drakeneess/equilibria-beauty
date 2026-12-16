@@ -149,6 +149,10 @@ export function CatalogSection({onConsult,newYear=false}:{onConsult:(packageName
             </button>
           </div>
         )}
+        <details className="catalog-disclaimer">
+          <summary>Índice completo de tratamientos faciales y corporales</summary>
+          <ul>{publishedBeautyPackages.map(item => <li key={item.id}><strong>{item.name}</strong> — {item.includedProcedures.join(", ")}. {sessionText(item)}.</li>)}</ul>
+        </details>
         <p className="catalog-disclaimer">
           Los procedimientos provienen de los catálogos de Equilibria. Las imágenes son ilustrativas, no
           fotografías de resultados reales. Consulta la disponibilidad y el número de citas con nuestro equipo.
