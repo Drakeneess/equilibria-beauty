@@ -7,6 +7,7 @@ import "./footer.css";
 import "./experience-media.css";
 import "./catalog.css";
 import "./christmas.css";
+import "./new-year.css";
 
 export const metadata: Metadata = {
   title: "Equilibria Beauty — Belleza en Equilibrio",

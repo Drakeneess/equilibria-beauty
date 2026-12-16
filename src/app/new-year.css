@@ -1,0 +1,35 @@
+/* Golden Midnight — independent New Year theme */
+.beauty-new-year {--bny-gold:#d8b57d;--bny-dark:#241c1a;}
+.beauty-new-year .notice--family {background:#241c1a;color:#f7e6c8;}
+.beauty-new-year .header {background:linear-gradient(110deg,#fffaf2,#efe0c9,#fffaf2);border-bottom:1px solid #b68b50;}
+.beauty-new-year .hero-copy {background:radial-gradient(ellipse at var(--glow-x,70%) var(--glow-y,20%),#74543b70,transparent 55%),linear-gradient(135deg,#241c1a,#4b322a);isolation:isolate;}
+.beauty-new-year .hero-copy::before {inset:18px;width:auto;border:1px solid #d8b57d66;background:none;pointer-events:none;}
+.beauty-new-year .hero h1 em {color:#f1d6a4;}
+.bny-kicker {color:#e4c69b;letter-spacing:.19em;text-transform:uppercase;font-size:10px;margin-bottom:18px;}
+.beauty-new-year .hero-photo {isolation:isolate;}
+.bny-art {position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden;}
+.bny-frame {position:absolute;inset:18px;border:1px solid #f5dba78c;}
+.bny-jewel {position:absolute;width:clamp(100px,19vw,250px);aspect-ratio:1;background:url("/seasonal/new-year/jewel.svg") center/contain no-repeat;filter:drop-shadow(0 4px 8px #241c1a55);animation:bny-sway 7s ease-in-out infinite alternate;transform-origin:top left;}
+.bny-jewel--left {left:12px;top:12px;}
+.bny-jewel--right {right:12px;bottom:12px;rotate:180deg;animation-delay:-3s;}
+.bny-glint {position:absolute;background:#fff4d8;box-shadow:0 0 9px 2px #e9c58780;clip-path:polygon(50% 0,65% 35%,100% 50%,65% 65%,50% 100%,35% 65%,0 50%,35% 35%);animation:bny-glint 4.5s ease-in-out infinite alternate;}
+.beauty-new-year .ribbon {background:linear-gradient(90deg,#ad8756,#ead1a5,#ad8756);}
+.bny-editorial {position:relative;isolation:isolate;overflow:hidden;text-align:center;padding:clamp(48px,6vw,90px) 24px;background:radial-gradient(ellipse at center,#654a35,#241c1a 75%);color:#fff1e0;border-block:1px solid #b68b50;}
+.bny-editorial-copy {position:relative;z-index:4;}
+.bny-editorial-copy>span {display:block;text-transform:uppercase;letter-spacing:.23em;font-size:10px;color:#e4c69b;}
+.bny-editorial-copy>strong {display:block;font:400 clamp(70px,12vw,150px)/1.1 var(--serif);color:#f1d6a4;text-shadow:0 0 30px #d8b57d44;}
+.bny-editorial-copy>p {font:italic 400 clamp(20px,3vw,35px)/1.3 var(--serif);margin:8px 0 0;}
+.beauty-new-year :is(.catalog-section,.faq,.family-section,.brand-story) {background:linear-gradient(135deg,#fffaf2,#eee0cc);}
+.beauty-new-year .catalog-card {border-color:#c8a773;background:#fffaf3;position:relative;isolation:isolate;}
+.beauty-new-year .catalog-card::before {content:"";display:block;height:23px;background:linear-gradient(100deg,#342520,#876447,#342520);border-bottom:1px solid #d8b57d;}
+.beauty-new-year .catalog-card::after {content:"✦";position:absolute;top:0;right:12px;color:#ffe7b9;font-size:18px;pointer-events:none;animation:bny-glint 4s ease-in-out infinite alternate;}
+.beauty-new-year .catalog-card:hover {box-shadow:0 12px 30px #8b684b33,0 0 0 1px #d8b57d;}
+.beauty-new-year .manifesto {background:radial-gradient(ellipse at center,#fff9ee,#e0c8a4);}
+.beauty-new-year .contact-text,.beauty-new-year .footer--beauty {background:linear-gradient(135deg,#4b322a,#241c1a);}
+.bny-editorial--footer {margin-top:28px;padding:45px 20px;}
+.bny-editorial--footer .bny-editorial-copy>strong {font-size:clamp(35px,5vw,64px);}
+.bny-editorial--footer .bny-editorial-copy>p {font-size:16px;}
+@keyframes bny-sway {from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
+@keyframes bny-glint {from{opacity:.35;scale:.85}to{opacity:1;scale:1.12}}
+@media(max-width:560px){.bny-jewel{width:90px}.bny-frame{inset:9px}.bny-editorial .bny-jewel{opacity:.55}.bny-glint:nth-child(even){display:none}.bny-editorial-copy>span{letter-spacing:.12em}}
+@media(prefers-reduced-motion:reduce){.bny-jewel,.bny-glint,.beauty-new-year .catalog-card::after{animation:none!important}}
