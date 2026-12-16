@@ -339,6 +339,7 @@ export function BeautyLanding() {
                 aria-label="Explorar la página institucional Equilibria: fisioterapia, kinesiología y bienestar"
               >
                 <span className="institutional-hero__ambient" aria-hidden="true" />
+                {newYear && <BeautyNewYearArt variant="institutional" />}
                 <span className="institutional-hero__visual-top">CENTRO EQUILIBRIA <span aria-hidden="true">↗</span></span>
                 <span className="institutional-hero__visual-center">
                   <span className="institutional-hero__orbit" aria-hidden="true"><span /></span>

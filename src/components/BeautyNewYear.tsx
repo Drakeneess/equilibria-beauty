@@ -16,9 +16,46 @@ export function useBeautyNewYear() {
   useBeautyHolidayMotion(active);
   return active;
 }
-export function BeautyNewYearArt(){
-  return <div className="bny-art" aria-hidden="true"><span className="bny-frame"/><span className="bny-jewel bny-jewel--left"/><span className="bny-jewel bny-jewel--right"/>{Array.from({length:14},(_,i)=><i className="bny-glint" key={i} style={{left:(i%2?4+i*7%13:83+i*7%13)+"%",top:(4+i*31%92)+"%",width:3+i%4,height:3+i%4,animationDelay:-i*.61+"s"}}/>)}</div>;
+type ArtVariant = "standard" | "catalog" | "institutional";
+
+export function BeautyNewYearArt({ variant = "standard" }: { variant?: ArtVariant }) {
+  const small = variant !== "standard";
+  return (
+    <div className={`bny-art bny-art--${variant}`} aria-hidden="true">
+      <span className="bny-frame" />
+      {variant === "standard" && <>
+        <span className="bny-jewel bny-jewel--left" />
+        <span className="bny-jewel bny-jewel--right" />
+      </>}
+      {variant !== "standard" && <>
+        <span className="bny-fillet bny-fillet--left" />
+        <span className="bny-fillet bny-fillet--right" />
+      </>}
+      {Array.from({ length: small ? 6 : 14 }, (_, i) => (
+        <i className="bny-glint" key={i} style={{
+          left: (small ? (i % 2 ? 4 : 96) : (i % 2 ? 4 + i * 7 % 13 : 83 + i * 7 % 13)) + "%",
+          top: (small ? 16 + Math.floor(i / 2) * 34 : 4 + i * 31 % 92) + "%",
+          width: 3 + i % 4,
+          height: 3 + i % 4,
+          animationDelay: -i * .61 + "s",
+        }} />
+      ))}
+    </div>
+  );
 }
+
+export function BeautyNewYearClasp() {
+  return (
+    <div className="bny-catalog-clasp" aria-hidden="true">
+      <span className="bny-clasp-line" />
+      <span className="bny-clasp-pearl" />
+      <span className="bny-clasp-gem"><i /></span>
+      <span className="bny-clasp-pearl" />
+      <span className="bny-clasp-line" />
+    </div>
+  );
+}
+
 export function BeautyNewYearEditorial({footer=false}:{footer?:boolean}){
   return <div className={"bny-editorial"+(footer?" bny-editorial--footer":"")}><BeautyNewYearArt/>
     {!footer && (
