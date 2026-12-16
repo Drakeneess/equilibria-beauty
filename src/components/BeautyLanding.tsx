@@ -278,6 +278,7 @@ export function BeautyLanding() {
         <section className="brand-section" id="nosotros" aria-labelledby="brand-title">
           <div className="brand-layout">
             <div className="brand-image">
+              {newYear && <BeautyNewYearArt />}
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/images/beauty-studio.webp" alt="Concepto de identidad de Equilibria Beauty en letras doradas sobre madera" loading="lazy" />
             </div>
@@ -360,6 +361,7 @@ export function BeautyLanding() {
 
         <section className="contact-banner" id="contacto" aria-labelledby="contact-title">
           <div className="contact-visual">
+              {newYear && <BeautyNewYearArt />}
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/images/beauty-identity.webp" alt="Concepto de Equilibria Beauty, logotipo dorado sobre una pared de tonos marfil" loading="lazy" />
           </div>
