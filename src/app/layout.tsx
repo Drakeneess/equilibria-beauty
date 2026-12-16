@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import "./seo-accessibility.css";
 import "./premium-motion.css";
 import "./brand-family.css";
 import "./contact-details.css";
