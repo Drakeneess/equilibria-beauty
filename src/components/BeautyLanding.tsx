@@ -244,7 +244,7 @@ export function BeautyLanding() {
             {newYear ? <div className="bny-kicker">✦ &nbsp; Edición Año Nuevo · 2027</div> : christmas ? <BeautyHolidaySignature /> : <div className="eyebrow light"><span className="tiny-rule" />Estética facial &amp; corporal</div>}
             <h1 id="hero-title">{newYear ? <>Un nuevo año <em>para brillar.</em></> : christmas ? <>Una Navidad <em>para brillar.</em></> : <>Belleza en <em>Equilibrio.</em></>}</h1>
             <div className="rule" />
-            <p className="hero-p">{newYear ? "Comienza un nuevo ciclo dedicándote tiempo para ti. Descubre una experiencia de cuidado personal a tu medida." : christmas ? "Celebra estas fiestas dedicándote un momento para ti. Descubre nuestros tratamientos faciales y corporales con atención personalizada." : "Tratamientos estéticos enfocados en el cuidado de la piel, la imagen personal y una atención hecha a tu medida."}</p>
+            <p className="hero-p">{newYear ? "Regálate tiempo para ti. Descubre nuestros tratamientos faciales y corporales a tu medida." : christmas ? "Celebra estas fiestas dedicándote un momento para ti. Descubre nuestros tratamientos faciales y corporales con atención personalizada." : "Tratamientos estéticos enfocados en el cuidado de la piel, la imagen personal y una atención hecha a tu medida."}</p>
             <div className="hero-buttons">
               <button className="btn btn-gold" type="button" onClick={() => openAppointment()}>◷ &nbsp; Solicitar cita</button>
               <a className="btn btn-outline" href="#tratamientos">Ver tratamientos <span className="arrow">↗</span></a>

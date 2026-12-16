@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 
 const SELECTOR = [
-  ".hero-photo", ".beauty-holiday-editorial", ".catalog-card",
+  ".hero-photo", ".bny-editorial", ".beauty-holiday-editorial", ".catalog-card",
   ".catalog-section__heading", ".brand-image", ".brand-story",
   ".manifesto", ".institutional-hero__visual", ".contact-visual",
   ".faq", ".beauty-holiday-signature--footer",
