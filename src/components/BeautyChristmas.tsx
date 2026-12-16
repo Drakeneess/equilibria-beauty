@@ -6,12 +6,12 @@ import { useBeautyHolidayMotion } from "./BeautyHolidayMotion";
 const START = Date.parse("2026-12-01T00:00:00-04:00");
 const END = Date.parse("2026-12-27T00:00:00-04:00");
 
-export function useBeautyChristmas() {
+export function useBeautyChristmas(suppressed = false) {
   const [active, setActive] = useState(false);
   useEffect(() => {
     const sync = () => {
       const now = Date.now();
-      const enabled = now >= START && now < END;
+      const enabled = !suppressed && now >= START && now < END;
       setActive(enabled);
       document.body.classList.toggle("beauty-christmas", enabled);
     };
@@ -25,7 +25,7 @@ export function useBeautyChristmas() {
       window.removeEventListener("focus", sync);
       document.body.classList.remove("beauty-christmas");
     };
-  }, []);
+  }, [suppressed]);
   useBeautyHolidayMotion(active);
   return active;
 }

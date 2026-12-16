@@ -1,5 +1,6 @@
 "use client";
 
+import { BeautyNewYearArt, BeautyNewYearClasp } from "./BeautyNewYear";
 import { useMemo, useState } from "react";
 import { publishedBeautyPackages, type CatalogPackage, type CatalogCategory } from "@/data/catalog";
 import { getCatalogImage } from "@/data/catalog/media";
@@ -18,7 +19,7 @@ function sessionText(item:CatalogPackage) {
   return item.sessions.mode === "per_procedure" ? "Sesiones por técnica" : "Sesiones: consultar";
 }
 
-export function CatalogSection({onConsult}:{onConsult:(packageName:string)=>void}) {
+export function CatalogSection({onConsult,newYear=false}:{onConsult:(packageName:string)=>void;newYear?:boolean}) {
   const [category,setCategory] = useState<Category>("all");
   const [search,setSearch] = useState("");
   const [limit,setLimit] = useState(PAGE_SIZE);
@@ -51,6 +52,7 @@ export function CatalogSection({onConsult}:{onConsult:(packageName:string)=>void
           </div>
         </div>
 
+        {newYear && <div className="bny-catalog-band"><span aria-hidden="true" className="bny-band-line" /><span>Edición Año Nuevo · 2027</span><span aria-hidden="true" className="bny-band-line" /></div>}
         <div className="catalog-controls">
           <div className="catalog-categories" role="group" aria-label="Filtrar paquetes por categoría">
             {categoryOptions.map(option => (
@@ -77,6 +79,7 @@ export function CatalogSection({onConsult}:{onConsult:(packageName:string)=>void
             {shown.map((item,index)=>(
               <article key={item.id} className="catalog-card" data-holiday-ornament={publishedBeautyPackages.indexOf(item) % 6} aria-labelledby={"catalog-title-"+item.id}>
                 <div className="catalog-card__image">
+                  {newYear && <BeautyNewYearArt variant="catalog" />}
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={getCatalogImage(item).src}
@@ -87,6 +90,7 @@ export function CatalogSection({onConsult}:{onConsult:(packageName:string)=>void
                     decoding="async"
                   />
                 </div>
+                {newYear && <BeautyNewYearClasp />}
                 <div className="catalog-card__top">
                   <span className="catalog-card__number">{String(index+1).padStart(2,"0")}</span>
                   <span className={"catalog-card__category catalog-card__category--"+item.category}>
